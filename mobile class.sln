@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mobile class", "mobile class\mobile class.csproj", "{AC189AF1-B2BA-47DA-AB72-8EA8E465E61D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC189AF1-B2BA-47DA-AB72-8EA8E465E61D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC189AF1-B2BA-47DA-AB72-8EA8E465E61D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC189AF1-B2BA-47DA-AB72-8EA8E465E61D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC189AF1-B2BA-47DA-AB72-8EA8E465E61D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B0A17390-7052-4EE8-BC3A-92FCC07BD2A5}
+	EndGlobalSection
+EndGlobal
